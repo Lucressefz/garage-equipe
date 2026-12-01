@@ -10,6 +10,12 @@ export const prixMoyen = (liste) =>
 
 // === Recherche (personne B) ===
 
+export function rechercher (liste, texte) {  
+   return  liste.filter(v =>
+        v.marque.toLowerCase().includes(texte.toLowerCase()) ||
+        v.modele.toLowerCase().includes(texte.toLowerCase())
+    );
+}
 
 // === Tri (personne C, trio uniquement) ===
 
