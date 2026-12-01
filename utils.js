@@ -1,6 +1,6 @@
 export const decrire = (v) => `${v.marque} ${v.modele} (${v.annee})`;
 
-export const formaterPrix = (prix) => `${prix} €`;
+export const formaterPrix = (prix) => `${prix.toLocaleString("fr-FR")} €` ;
 
 // === Statistiques (personne A) ===
 
