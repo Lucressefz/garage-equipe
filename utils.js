@@ -1,6 +1,6 @@
 export const decrire = (v) => `${v.marque} ${v.modele} (${v.annee})`;
 
-export const formaterPrix = (prix) => `${prix} €`;
+export const formaterPrix = (prix) => `${prix.toFixed(2).replace('.', ',')} €`;
 
 // === Statistiques (personne A) ===
 
