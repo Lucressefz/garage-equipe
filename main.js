@@ -10,7 +10,7 @@ console.log("Statistiques :", utils.statistiques(vehicules));
 
 
 // === Prix moyen ===
-console.log("Prix moyen :", utils.formaterPrix(utils.prixMoyen(vehicules)));
+console.log("Prix moyen :", utils.formaterPrix(utils.prixMoyen(vehicules) ) );
 
 // === Recherche (personne B) ===
 console.log("Véhicules contenant 're' :", utils.rechercher(vehicules, "re").map(utils.decrire));
